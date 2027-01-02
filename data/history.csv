@@ -824,3 +824,6 @@ date,location,storage,future_storage,irrigation,risk,severity,stress_days
 2026-12-31,Dettenhausen,140.64,156.22,0.0,SAFE,LOW,0.0
 2026-12-31,Gauting,100.0,100.0,0.0,SAFE,LOW,0.0
 2026-12-31,Waging am See,70.0,70.0,0.0,SAFE,LOW,0.0
+2027-01-02,Dettenhausen,155.79,166.71,0.0,SAFE,LOW,0.0
+2027-01-02,Gauting,99.59,100.0,0.0,SAFE,LOW,0.0
+2027-01-02,Waging am See,67.99,70.0,0.0,SAFE,LOW,0.0
